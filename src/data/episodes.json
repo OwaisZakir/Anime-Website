@@ -1,0 +1,26 @@
+[
+  {
+    "id": "e1",
+    "animeId": "a1",
+    "title": "Ep 1 - Ignition",
+    "number": 1,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "duration": 1400
+  },
+  {
+    "id": "e2",
+    "animeId": "a1",
+    "title": "Ep 2 - Aftermath",
+    "number": 2,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "duration": 1350
+  },
+  {
+    "id": "e3",
+    "animeId": "a2",
+    "title": "Ep 1 - New Bloom",
+    "number": 1,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "duration": 1200
+  }
+]

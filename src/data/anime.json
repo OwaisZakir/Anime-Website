@@ -1,0 +1,35 @@
+[
+  {
+    "id": "a1",
+    "title": "Akira Saga",
+    "slug": "akira-saga",
+    "synopsis": "Sci-fi city rebellion.",
+    "genres": ["Action", "Sci-Fi"],
+    "coverImage": "https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=800&h=1200&fit=crop",
+    "status": "ongoing",
+    "year": 2024,
+    "episodesCount": 4
+  },
+  {
+    "id": "a2",
+    "title": "Moon Garden",
+    "slug": "moon-garden",
+    "synopsis": "Gentle fantasy slice-of-life.",
+    "genres": ["Fantasy", "Slice of Life"],
+    "coverImage": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&h=1200&fit=crop",
+    "status": "completed",
+    "year": 2019,
+    "episodesCount": 24
+  },
+  {
+    "id": "a3",
+    "title": "Samurai Dawn",
+    "slug": "samurai-dawn",
+    "synopsis": "Period action drama.",
+    "genres": ["Action", "Drama"],
+    "coverImage": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?w=800&h=1200&fit=crop",
+    "status": "ongoing",
+    "year": 2025,
+    "episodesCount": 8
+  }
+]
